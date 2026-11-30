@@ -1,1 +1,195 @@
-a
+{
+  "schemaVersion": 1,
+  "plugins": [
+    {
+      "id": "org-admin",
+      "name": "Vereins- & Teamverwaltung",
+      "descriptionDe": "Grafische Verwaltung für Vereine (Clubs), Teams, Mitglieder, Rollen, Gruppen/Tags und atomare Einladungslinks.",
+      "descriptionEn": "Graphical management for clubs, teams, memberships, roles, custom groups/tags, and atomic invitation links.",
+      "category": "system",
+      "repository": "moritztw/SidelineOS-org-admin",
+      "author": "moritztw",
+      "icon": "users",
+      "sdkVersion": "2.0",
+      "minCoreVersion": "0.2.0",
+      "surface": "system",
+      "scopes": ["club", "global"],
+      "permissions": [
+        "db:plugin-schema",
+        "ui:club-panel",
+        "ui:system-panel",
+        "notifications:send",
+        "core:org-manage",
+        "core:users-manage"
+      ],
+      "defaultAssetName": "org-admin.tar.gz"
+    },
+    {
+      "id": "storage-s3",
+      "name": "S3 & Multi-Node Storage",
+      "descriptionDe": "Bindet S3-, R2-, MinIO- und Garage-Nodes an, verwaltet Vereins-Quotas, Verbrauchsabgleiche und Cleanup-Jobs.",
+      "descriptionEn": "Connects S3, R2, MinIO, and Garage storage nodes, manages club quotas, usage reconciliation, and cleanup queues.",
+      "category": "system",
+      "repository": "moritztw/SidelineOS-storage-s3",
+      "author": "moritztw",
+      "icon": "hard-drive",
+      "sdkVersion": "2.0",
+      "minCoreVersion": "0.2.0",
+      "surface": "system",
+      "scopes": ["global"],
+      "permissions": [
+        "db:plugin-schema",
+        "ui:system-panel",
+        "storage:provider",
+        "core:storage-quota-manage",
+        "core:storage-nodes-manage"
+      ],
+      "defaultAssetName": "storage-s3.tar.gz"
+    },
+    {
+      "id": "channel-smtp",
+      "name": "E-Mail (SMTP)",
+      "descriptionDe": "Versendet SidelineOS-Benachrichtigungen und Einladungen per SMTP als Notification-Channel-Plugin.",
+      "descriptionEn": "Provides SMTP email delivery as a standard notification channel plugin including test dispatch and templates.",
+      "category": "system",
+      "repository": "moritztw/SidelineOS-channel-smtp",
+      "author": "moritztw",
+      "icon": "mail",
+      "sdkVersion": "2.0",
+      "minCoreVersion": "0.2.0",
+      "surface": "system",
+      "scopes": ["global"],
+      "permissions": [
+        "db:plugin-schema",
+        "ui:system-panel",
+        "notifications:channel"
+      ],
+      "defaultAssetName": "channel-smtp.tar.gz"
+    },
+    {
+      "id": "plugin-store",
+      "name": "Plugin-Store & Updates",
+      "descriptionDe": "Katalog, GitHub-Release-Installation, Update-Prüfung, Rollback und Club-/Team-Freigabematrix.",
+      "descriptionEn": "Catalog, GitHub release installation, update checker, version rollback, and club/team scope matrix.",
+      "category": "system",
+      "repository": "moritztw/SidelineOS-plugin-store",
+      "author": "moritztw",
+      "icon": "store",
+      "sdkVersion": "2.0",
+      "minCoreVersion": "0.2.0",
+      "surface": "system",
+      "scopes": ["global"],
+      "permissions": [
+        "db:plugin-schema",
+        "ui:system-panel",
+        "core:plugins-manage"
+      ],
+      "defaultAssetName": "plugin-store.tar.gz"
+    },
+    {
+      "id": "dev-git-tools",
+      "name": "Dev Git-Build-Tools",
+      "descriptionDe": "Klont, baut und aktualisiert Plugins direkt aus Git-Branches (nur bei aktivem DEV_ALLOW_GIT_INSTALL).",
+      "descriptionEn": "Developer utility to clone, build, and hot-reload plugins directly from Git branches when DEV_ALLOW_GIT_INSTALL is enabled.",
+      "category": "system",
+      "repository": "moritztw/SidelineOS-dev-git-tools",
+      "author": "moritztw",
+      "icon": "git-branch",
+      "sdkVersion": "2.0",
+      "minCoreVersion": "0.2.0",
+      "surface": "system",
+      "scopes": ["global"],
+      "permissions": [
+        "db:plugin-schema",
+        "ui:system-panel",
+        "dev:git-install",
+        "core:plugins-manage"
+      ],
+      "defaultAssetName": "dev-git-tools.tar.gz"
+    },
+    {
+      "id": "video-analysis",
+      "name": "Videoanalyse",
+      "descriptionDe": "Film Room, 25-fps-Telestration, Hudl-Breakdown & CSV-Import, Sync-Editor, Smart Playlists sowie vereinsweite Videoverwaltung.",
+      "descriptionEn": "Film Room, 25-fps telestration, Hudl breakdown import, multi-angle sync editor, smart playlists, and club video library.",
+      "category": "feature",
+      "repository": "moritztw/SidelineOS-video",
+      "author": "moritztw",
+      "icon": "film",
+      "sdkVersion": "2.0",
+      "minCoreVersion": "0.2.0",
+      "surface": "app",
+      "scopes": ["team", "club"],
+      "permissions": [
+        "db:plugin-schema",
+        "storage:team-rw",
+        "storage:club-rw",
+        "share:public-links",
+        "notifications:send",
+        "ui:account-panel",
+        "ui:club-panel",
+        "ui:system-panel"
+      ],
+      "defaultAssetName": "video-analysis.tar.gz"
+    },
+    {
+      "id": "attendance",
+      "name": "Anwesenheit & Trainingsplanung",
+      "descriptionDe": "Trackt Zu- und Absagen sowie Trainings- und Spieltags-Anwesenheit von Spielern und Coaches pro Team.",
+      "descriptionEn": "Tracks practice and gameday attendance, RSVPs, and participation analytics for players and coaches per team.",
+      "category": "feature",
+      "repository": "moritztw/SidelineOS-attendance",
+      "author": "moritztw",
+      "icon": "clipboard-check",
+      "sdkVersion": "2.0",
+      "minCoreVersion": "0.2.0",
+      "surface": "app",
+      "scopes": ["team"],
+      "permissions": [
+        "db:plugin-schema",
+        "storage:team-rw",
+        "notifications:send",
+        "ui:account-panel",
+        "ui:club-panel"
+      ],
+      "defaultAssetName": "attendance.tar.gz"
+    },
+    {
+      "id": "themepack",
+      "name": "SidelineOS Theme-Pack",
+      "descriptionDe": "Erweitert SidelineOS um zusätzliche Hell-/Dunkel- und Kontrast-Themes für Instanz, Vereine und Benutzerprofile.",
+      "descriptionEn": "Adds curated light, dark, and high-contrast theme presets for instance defaults, clubs, and individual user profiles.",
+      "category": "feature",
+      "repository": "moritztw/SidelineOS-themepack",
+      "author": "moritztw",
+      "icon": "layers",
+      "sdkVersion": "2.0",
+      "minCoreVersion": "0.2.0",
+      "surface": "headless",
+      "scopes": ["club", "team"],
+      "permissions": [
+        "theme:presets"
+      ],
+      "defaultAssetName": "themepack.tar.gz"
+    },
+    {
+      "id": "playbook",
+      "name": "Playbook Generator",
+      "descriptionDe": "Interaktiver Playbook-Editor für Offense-, Defense- und Special-Teams-Konzepte inkl. Formationen und Export.",
+      "descriptionEn": "Interactive playbook designer for offense, defense, and special teams installations including formations and exports.",
+      "category": "feature",
+      "repository": "moritztw/SidelineOS-playbook",
+      "author": "moritztw",
+      "icon": "book-open",
+      "sdkVersion": "2.0",
+      "minCoreVersion": "0.2.0",
+      "surface": "app",
+      "scopes": ["team"],
+      "permissions": [
+        "db:plugin-schema",
+        "storage:team-rw"
+      ],
+      "defaultAssetName": "playbook.tar.gz"
+    }
+  ]
+}

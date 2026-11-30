@@ -2,6 +2,26 @@
   "schemaVersion": 1,
   "plugins": [
     {
+      "id": "plugin-store",
+      "name": "Plugin-Store & Updates",
+      "descriptionDe": "Katalog, GitHub-Release-Installation, Update-Prüfung, Rollback und Club-/Team-Freigabematrix.",
+      "descriptionEn": "Catalog, GitHub release installation, update checker, version rollback, and club/team scope matrix.",
+      "category": "system",
+      "repository": "moritztw/SidelineOS-plugin-store",
+      "author": "moritztw",
+      "icon": "store",
+      "sdkVersion": "2.0",
+      "minCoreVersion": "0.2.0",
+      "surface": "system",
+      "scopes": ["global"],
+      "permissions": [
+        "db:plugin-schema",
+        "ui:system-panel",
+        "core:plugins-manage"
+      ],
+      "defaultAssetName": "plugin-store.tar.gz"
+    },
+    {
       "id": "dev-git-tools",
       "name": "Dev Git-Build-Tools",
       "descriptionDe": "Klont, baut und aktualisiert Plugins direkt aus Git-Branches (nur Entwicklung/Staging bei aktivem ALLOW_DEV_PLUGINS=true).",
@@ -86,26 +106,6 @@
         "notifications:channel"
       ],
       "defaultAssetName": "channel-smtp.tar.gz"
-    },
-    {
-      "id": "plugin-store",
-      "name": "Plugin-Store & Updates",
-      "descriptionDe": "Katalog, GitHub-Release-Installation, Update-Prüfung, Rollback und Club-/Team-Freigabematrix.",
-      "descriptionEn": "Catalog, GitHub release installation, update checker, version rollback, and club/team scope matrix.",
-      "category": "system",
-      "repository": "moritztw/SidelineOS-plugin-store",
-      "author": "moritztw",
-      "icon": "store",
-      "sdkVersion": "2.0",
-      "minCoreVersion": "0.2.0",
-      "surface": "system",
-      "scopes": ["global"],
-      "permissions": [
-        "db:plugin-schema",
-        "ui:system-panel",
-        "core:plugins-manage"
-      ],
-      "defaultAssetName": "plugin-store.tar.gz"
     },
     {
       "id": "video-analysis",

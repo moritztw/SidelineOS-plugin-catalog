@@ -42,7 +42,7 @@
       ],
       "defaultAssetName": "dev-git-tools.tar.gz"
     },
-{
+    {
       "id": "org-admin",
       "name": "Vereins- & Teamverwaltung",
       "descriptionDe": "Grafische Verwaltung für Vereine (Clubs), Teams, Archivierung, Mitglieder, Rollen, Gruppen/Tags, Einladungslinks und Team-Module.",
@@ -65,6 +65,28 @@
         "core:plugins-manage"
       ],
       "defaultAssetName": "org-admin.tar.gz"
+    },
+    {
+      "id": "storage",
+      "name": "Storage & Quotas",
+      "descriptionDe": "Backend-agnostische Speicher-, Quota-, Migrations- und Datenhandling-Schicht für SidelineOS. Orchestriert beliebige Storage-Driver-Plugins, verwaltet globale Standard- und Vereins-Quotas, Verbrauchsabgleiche, Cross-Driver-Migrationen und die zentrale Cleanup-Queue.",
+      "descriptionEn": "Backend-agnostic storage, quota, migration, and data handling layer for SidelineOS. Orchestrates storage driver plugins, manages global default and club quotas, usage reconciliation, cross-driver migrations, and the central cleanup queue.",
+      "category": "system",
+      "repository": "moritztw/SidelineOS-storage",
+      "author": "moritztw",
+      "icon": "hard-drive",
+      "sdkVersion": "2.0",
+      "minCoreVersion": "0.2.0",
+      "surface": "system",
+      "scopes": ["global"],
+      "permissions": [
+        "db:plugin-schema",
+        "ui:system-panel",
+        "storage:provider",
+        "core:storage-quota-manage",
+        "core:storage-nodes-manage"
+      ],
+      "defaultAssetName": "storage.tar.gz"
     },
     {
       "id": "storage-s3",

@@ -2,6 +2,27 @@
   "schemaVersion": 1,
   "plugins": [
     {
+      "id": "dev-git-tools",
+      "name": "Dev Git-Build-Tools",
+      "descriptionDe": "Klont, baut und aktualisiert Plugins direkt aus Git-Branches (nur Entwicklung/Staging bei aktivem ALLOW_DEV_PLUGINS=true).",
+      "descriptionEn": "Developer utility to clone, build, and hot-reload plugins directly from Git branches (development/staging only when ALLOW_DEV_PLUGINS=true is enabled).",
+      "category": "system",
+      "repository": "moritztw/SidelineOS-dev-git-tools",
+      "author": "moritztw",
+      "icon": "git-branch",
+      "sdkVersion": "2.0",
+      "minCoreVersion": "0.2.0",
+      "surface": "system",
+      "scopes": ["global"],
+      "permissions": [
+        "db:plugin-schema",
+        "ui:system-panel",
+        "dev:git-install",
+        "core:plugins-manage"
+      ],
+      "defaultAssetName": "dev-git-tools.tar.gz"
+    }
+    {
       "id": "org-admin",
       "name": "Vereins- & Teamverwaltung",
       "descriptionDe": "Grafische Verwaltung für Vereine (Clubs), Teams, Mitglieder, Rollen, Gruppen/Tags und atomare Einladungslinks.",
@@ -85,27 +106,6 @@
         "core:plugins-manage"
       ],
       "defaultAssetName": "plugin-store.tar.gz"
-    },
-    {
-      "id": "dev-git-tools",
-      "name": "Dev Git-Build-Tools",
-      "descriptionDe": "Klont, baut und aktualisiert Plugins direkt aus Git-Branches (nur bei aktivem DEV_ALLOW_GIT_INSTALL).",
-      "descriptionEn": "Developer utility to clone, build, and hot-reload plugins directly from Git branches when DEV_ALLOW_GIT_INSTALL is enabled.",
-      "category": "system",
-      "repository": "moritztw/SidelineOS-dev-git-tools",
-      "author": "moritztw",
-      "icon": "git-branch",
-      "sdkVersion": "2.0",
-      "minCoreVersion": "0.2.0",
-      "surface": "system",
-      "scopes": ["global"],
-      "permissions": [
-        "db:plugin-schema",
-        "ui:system-panel",
-        "dev:git-install",
-        "core:plugins-manage"
-      ],
-      "defaultAssetName": "dev-git-tools.tar.gz"
     },
     {
       "id": "video-analysis",

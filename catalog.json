@@ -41,12 +41,12 @@
         "core:plugins-manage"
       ],
       "defaultAssetName": "dev-git-tools.tar.gz"
-    }
-    {
+    },
+{
       "id": "org-admin",
       "name": "Vereins- & Teamverwaltung",
-      "descriptionDe": "Grafische Verwaltung für Vereine (Clubs), Teams, Mitglieder, Rollen, Gruppen/Tags und atomare Einladungslinks.",
-      "descriptionEn": "Graphical management for clubs, teams, memberships, roles, custom groups/tags, and atomic invitation links.",
+      "descriptionDe": "Grafische Verwaltung für Vereine (Clubs), Teams, Archivierung, Mitglieder, Rollen, Gruppen/Tags, Einladungslinks und Team-Module.",
+      "descriptionEn": "Graphical management for clubs, teams, archiving, memberships, roles, custom groups/tags, invitation links, and team modules.",
       "category": "system",
       "repository": "moritztw/SidelineOS-org-admin",
       "author": "moritztw",
@@ -61,7 +61,8 @@
         "ui:system-panel",
         "notifications:send",
         "core:org-manage",
-        "core:users-manage"
+        "core:users-manage",
+        "core:plugins-manage"
       ],
       "defaultAssetName": "org-admin.tar.gz"
     },

@@ -195,7 +195,7 @@
     },
     {
       "id": "playbook",
-      "name": "Playbook Generator",
+      "name": "Playbook",
       "descriptionDe": "Interaktiver Playbook-Editor für Offense-, Defense- und Special-Teams-Konzepte inkl. Formationen und Export.",
       "descriptionEn": "Interactive playbook designer for offense, defense, and special teams installations including formations and exports.",
       "category": "feature",
@@ -207,8 +207,7 @@
       "surface": "app",
       "scopes": ["team"],
       "permissions": [
-        "db:plugin-schema",
-        "storage:team-rw"
+        "db:plugin-schema"
       ],
       "defaultAssetName": "playbook.tar.gz"
     }

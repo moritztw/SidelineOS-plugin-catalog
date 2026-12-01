@@ -177,9 +177,9 @@
     },
     {
       "id": "themepack",
-      "name": "SidelineOS Theme-Pack",
-      "descriptionDe": "Erweitert SidelineOS um zusätzliche Hell-/Dunkel- und Kontrast-Themes für Instanz, Vereine und Benutzerprofile.",
-      "descriptionEn": "Adds curated light, dark, and high-contrast theme presets for instance defaults, clubs, and individual user profiles.",
+      "name": "ThemePack",
+      "descriptionDe": "Erweitert SidelineOS um zusätzliche Hell-/Dunkel- und Kontrast-Themes für Instanz-Standard und Benutzerprofile.",
+      "descriptionEn": "Adds curated light, dark, and high-contrast theme presets for instance defaults and individual user profiles.",
       "category": "feature",
       "repository": "moritztw/SidelineOS-themepack",
       "author": "moritztw",
@@ -187,7 +187,7 @@
       "sdkVersion": "2.0",
       "minCoreVersion": "0.2.0",
       "surface": "headless",
-      "scopes": ["club", "team"],
+      "scopes": ["global"],
       "permissions": [
         "theme:presets"
       ],

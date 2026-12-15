@@ -179,18 +179,21 @@
     {
       "id": "themepack",
       "name": "ThemePack",
-      "descriptionDe": "Erweitert SidelineOS um zusätzliche Hell-/Dunkel- und Kontrast-Themes für Instanz-Standard und Benutzerprofile.",
-      "descriptionEn": "Adds curated light, dark, and high-contrast theme presets for instance defaults and individual user profiles.",
+      "descriptionDe": "Kuratierte Theme-Engine-2.0-Presets (Offline-Grundstamm) sowie dynamischer HTTPS-Theme-Katalog mit ETag/SHA-256-Prüfung, WCAG-Kontrastcheck und Sysadmin-Verwaltung.",
+      "descriptionEn": "Curated Theme Engine 2.0 presets (offline fallback) plus dynamic HTTPS theme catalog sync with ETag/SHA-256 verification, WCAG contrast checks, and system admin panel.",
       "category": "feature",
+      "catalogCategory": "core",
       "repository": "moritztw/SidelineOS-themepack",
       "author": "moritztw",
       "icon": "layers",
-      "sdkVersion": "2.0",
-      "minCoreVersion": "0.2.0",
+      "sdkVersion": "3.0",
+      "minCoreVersion": "0.3.0",
       "surface": "headless",
       "scopes": ["global"],
       "permissions": [
-        "theme:presets"
+        "theme:presets",
+        "db:plugin-schema",
+        "ui:system-panel"
       ],
       "defaultAssetName": "themepack.tar.gz"
     },

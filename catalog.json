@@ -205,9 +205,10 @@
     "id": "channel-smtp",
     "name": "E-Mail (SMTP)",
     "kurzbeschreibung": "Versendet SidelineOS-Benachrichtigungen und Einladungen per SMTP.",
-    "version": "1.0.0",
-    "sdkVersion": "2.0",
-    "minCoreVersion": "0.2.0",
+    "version": "2.0.0",
+    "sdkVersion": "3.0",
+    "minCoreVersion": "0.3.0",
+    "catalogCategory": "core",
     "author": "moritztw",
     "repositoryUrl": "https://github.com/moritztw/SidelineOS-channel-smtp",
     "icon": "mail",
@@ -217,7 +218,7 @@
       "ui:system-panel"
     ],
     "navigation": {
-      "surface": "system",
+      "surface": "headless",
       "scopes": [
         "global"
       ],
@@ -227,6 +228,7 @@
           "target": "system",
           "group": "Kommunikation",
           "label": "E-Mail (SMTP)",
+          "labelEn": "Email (SMTP)",
           "routeSegment": "smtp"
         }
       ]

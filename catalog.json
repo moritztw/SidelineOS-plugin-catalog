@@ -426,6 +426,39 @@
     "manifest_url": "https://raw.githubusercontent.com/moritztw/SidelineOS-pdfme/refs/heads/main/plugin.json"
   },
   {
+    "id": "plugin-store",
+    "name": "Plugin-Store & Updates",
+    "kurzbeschreibung": "Katalog, kompatible GitHub-Releases (SDK 3.0), Ein-Klick-Installation, Updates und Versions-Rollback.",
+    "version": "0.3.0",
+    "sdkVersion": "3.0",
+    "minCoreVersion": "0.3.0",
+    "catalogCategory": "core",
+    "author": "moritztw",
+    "repositoryUrl": "https://github.com/moritztw/SidelineOS-plugin-store",
+    "icon": "store",
+    "permissions": [
+      "db:plugin-schema",
+      "ui:system-panel",
+      "core:plugins-manage"
+    ],
+    "navigation": {
+      "surface": "system",
+      "scopes": [
+        "global"
+      ],
+      "settingsPanels": [
+        {
+          "id": "store-catalog",
+          "target": "system",
+          "group": "Plugins",
+          "label": "Plugin-Store",
+          "routeSegment": "store"
+        }
+      ]
+    },
+    "manifest_url": "https://raw.githubusercontent.com/moritztw/SidelineOS-plugin-store/refs/heads/main/plugin.json"
+  },
+  {
     "id": "storage",
     "name": "Storage & Quotas",
     "kurzbeschreibung": "Backend-agnostische Speicher-, Quota-, Multi-Pool-, Standort- und Migrationsschicht für SidelineOS.",

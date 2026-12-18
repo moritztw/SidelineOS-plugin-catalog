@@ -1,0 +1,11 @@
+SidelineOS-org-admin
+SidelineOS-calendar
+SidelineOS-storage
+SidelineOS-storage-s3
+SidelineOS-channel-smtp
+SidelineOS-pdfme
+SidelineOS-video
+SidelineOS-attendance
+SidelineOS-themepack
+SidelineOS-dev-git-tools
+SidelineOS-templateplugin

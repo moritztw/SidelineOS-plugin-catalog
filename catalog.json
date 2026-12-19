@@ -182,7 +182,7 @@
       "share:public-links",
       "grants:manage",
       "metrics:emit",
-      "ui:home-widget"
+      "ui:entity-embed"
     ],
     "navigation": {
       "surface": "app",
@@ -218,18 +218,56 @@
         }
       ]
     },
-    "widgets": [
+    "entities": [
       {
-        "id": "upcoming-events",
-        "title": "Nächste Termine",
-        "description": "Kommende Trainings, Spiele und Meetings im Überblick.",
+        "type": "event",
+        "kind": "item",
+        "label": "Termin",
+        "pluralLabel": "Termine",
+        "description": "Einzelner Termin (Training, Spiel, Meeting oder Turnier) inkl. Zeitraum, Ort und Wiederholung.",
+        "icon": "calendar",
+        "modes": [
+          "chip",
+          "card",
+          "embed"
+        ],
         "scopes": [
           "user",
           "space"
         ],
-        "size": "md",
-        "order": 10,
-        "routeSegment": ""
+        "pickerEnabled": true,
+        "pinnableToHome": true,
+        "supportsLiveSync": false,
+        "quickCreate": {
+          "label": "Neuen Termin erstellen",
+          "routeSegment": "new"
+        }
+      },
+      {
+        "type": "preset",
+        "presetId": "upcoming-events",
+        "kind": "preset",
+        "label": "Nächste Termine",
+        "description": "Kommende Trainings, Spiele und Meetings im gewählten Bezugskontext.",
+        "icon": "calendar",
+        "modes": [
+          "card",
+          "embed"
+        ],
+        "scopes": [
+          "user",
+          "space"
+        ],
+        "pinnableToHome": true,
+        "defaultPinned": true,
+        "defaultSpan": "half",
+        "allowedSubjectModes": [
+          "space",
+          "viewer",
+          "pin_creator",
+          "member"
+        ],
+        "defaultSubjectMode": "space"
       }
     ],
     "entityRoutes": [
@@ -1294,19 +1332,94 @@
       "notifications:send",
       "grants:manage",
       "metrics:emit",
-      "ui:entity-slot",
+      "ui:entity-embed",
+      "entities:data-export",
       "ui:account-panel",
       "ui:space-panel",
       "ui:system-panel"
     ],
-    "entitySlots": [
+    "entities": [
       {
-        "id": "event-videos",
-        "targetEntityType": "event",
-        "label": "Videos",
-        "labelEn": "Videos",
-        "order": 30,
-        "placement": "tab"
+        "type": "reel",
+        "kind": "item",
+        "label": "Video-Reel",
+        "labelEn": "Video Reel",
+        "pluralLabel": "Video-Reels",
+        "pluralLabelEn": "Video Reels",
+        "description": "Vollständiges Spiel- oder Trainingsvideo mit Spielzügen, Kamerawinkeln und Breakdown.",
+        "icon": "film",
+        "modes": [
+          "chip",
+          "card",
+          "embed",
+          "stage"
+        ],
+        "scopes": [
+          "user",
+          "space"
+        ],
+        "pickerEnabled": true,
+        "pinnableToHome": true,
+        "supportsLiveSync": true,
+        "quickCreate": {
+          "label": "Video hochladen",
+          "labelEn": "Upload video",
+          "routeSegment": "upload"
+        },
+        "dataSchemas": [
+          "sideline.play-dataset.v1"
+        ]
+      },
+      {
+        "type": "clip",
+        "kind": "item",
+        "label": "Video-Clip",
+        "labelEn": "Video Clip",
+        "pluralLabel": "Video-Clips",
+        "pluralLabelEn": "Video Clips",
+        "description": "Einzelner Spielzug (Clip) inklusive Kamerawinkel und Breakdown-Daten.",
+        "icon": "film",
+        "modes": [
+          "chip",
+          "card",
+          "embed",
+          "stage"
+        ],
+        "scopes": [
+          "user",
+          "space"
+        ],
+        "pickerEnabled": true,
+        "pinnableToHome": true,
+        "supportsLiveSync": true
+      },
+      {
+        "type": "preset",
+        "presetId": "latest-edited-video",
+        "kind": "preset",
+        "label": "Zuletzt bearbeitetes Video",
+        "labelEn": "Latest edited video",
+        "description": "Zeigt das aktuellste Video im gewählten Bezugskontext.",
+        "icon": "film",
+        "modes": [
+          "card",
+          "embed"
+        ],
+        "scopes": [
+          "user",
+          "space"
+        ],
+        "pickerEnabled": true,
+        "pinnableToHome": true,
+        "defaultPinned": true,
+        "defaultSpan": "half",
+        "allowedSubjectModes": [
+          "space",
+          "viewer",
+          "pin_creator",
+          "member"
+        ],
+        "defaultSubjectMode": "space"
       }
     ],
     "entityRoutes": [
@@ -1315,6 +1428,12 @@
         "routeTemplate": "film-room?reelId=:id",
         "routeSegment": "film-room",
         "paramKey": "reelId"
+      },
+      {
+        "entityType": "clip",
+        "routeTemplate": "film-room?clipId=:id",
+        "routeSegment": "film-room",
+        "paramKey": "clipId"
       }
     ],
     "navigation": {

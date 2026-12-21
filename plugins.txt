@@ -7,6 +7,7 @@ SidelineOS-channel-smtp
 SidelineOS-pdfme
 SidelineOS-video
 SidelineOS-attendance
+SidelineOS-runbook
 SidelineOS-themepack
 SidelineOS-dev-git-tools
 SidelineOS-templateplugin

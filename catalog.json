@@ -508,7 +508,7 @@
     "id": "plugin-store",
     "name": "Plugin-Store & Updates",
     "kurzbeschreibung": "Katalog, kompatible GitHub-Releases (SDK 3.0), Ein-Klick-Installation, Updates und Versions-Rollback.",
-    "version": "0.3.0",
+    "version": "0.3.1",
     "sdkVersion": "3.0",
     "minCoreVersion": "0.3.0",
     "catalogCategory": "core",
@@ -553,7 +553,6 @@
       "db:plugin-schema",
       "grants:manage",
       "metrics:emit",
-      "ui:entity-slot",
       "ui:entity-embed"
     ],
     "navigation": {
@@ -647,29 +646,6 @@
           "member"
         ],
         "defaultSubjectMode": "space"
-      }
-    ],
-    "entitySlots": [
-      {
-        "id": "calendar.event.detail.tab",
-        "targetEntityType": "event",
-        "label": "Runbook",
-        "region": "tab",
-        "placement": "tab"
-      },
-      {
-        "id": "calendar.event.card.badges",
-        "targetEntityType": "event",
-        "label": "Runbook-Status",
-        "region": "badge",
-        "placement": "card"
-      },
-      {
-        "id": "calendar.event.detail.header-action",
-        "targetEntityType": "event",
-        "label": "Runbook öffnen",
-        "region": "header-action",
-        "placement": "card"
       }
     ],
     "entityRoutes": [

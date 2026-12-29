@@ -690,6 +690,47 @@
     "manifest_url": "https://raw.githubusercontent.com/moritztw/SidelineOS-playbook/refs/heads/main/plugin.json"
   },
   {
+    "id": "plugin-deploy",
+    "name": "Plugin-Deployments",
+    "kurzbeschreibung": "Veröffentlicht installierte Plugins als ablenkungsfreie Standalone-Gast-Anwendungen mit lokaler Browser-Speicherung unter eigenen Subdomains.",
+    "version": "1.0.0",
+    "sdkVersion": "3.0",
+    "minCoreVersion": "0.3.0",
+    "catalogCategory": "core",
+    "icon": "globe",
+    "author": "SidelineOS",
+    "repositoryUrl": "https://github.com/moritztw/sidelineos-plugin-deploy",
+    "permissions": [
+      "db:plugin-schema",
+      "public:routes",
+      "core:plugins-manage",
+      "ui:system-panel"
+    ],
+    "navigation": {
+      "surface": "system",
+      "scopes": [
+        "global"
+      ],
+      "order": 45,
+      "settingsPanels": [
+        {
+          "id": "deployments",
+          "target": "system",
+          "label": "Plugin-Deployments",
+          "routeSegment": "deployments",
+          "order": 45
+        }
+      ]
+    },
+    "publicRoutes": [
+      {
+        "pathPrefix": "/deploy",
+        "label": "Standalone-Deployment"
+      }
+    ],
+    "manifest_url": "https://raw.githubusercontent.com/moritztw/SidelineOS-plugin-deploy/refs/heads/main/plugin.json"
+  },
+  {
     "id": "plugin-store",
     "name": "Plugin-Store & Updates",
     "kurzbeschreibung": "Katalog, kompatible GitHub-Releases (SDK 3.0), Ein-Klick-Installation, Updates und Versions-Rollback.",

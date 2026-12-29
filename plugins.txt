@@ -1,5 +1,6 @@
 SidelineOS-org-admin
 SidelineOS-plugin-store
+SidelineOS-plugin-deploy
 SidelineOS-calendar
 SidelineOS-storage
 SidelineOS-storage-s3
